@@ -18,6 +18,7 @@ export default function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <Cursor />
 
       <div id="loader" className={loaded ? "hide" : ""}>
@@ -31,7 +32,7 @@ export default function App() {
 
       <Navbar />
 
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <Marquee />
         <About />
